@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-glimmer-desktop"
+version = "0.1.0"
+description = "Local desktop CLI and context planner for Meta Muse Glimmer 1.5 30B"
+requires-python = ">=3.11"
+
+[project.scripts]
+muse-glimmer-desk = "muse_glimmer.cli:main"
